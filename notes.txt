@@ -1,0 +1,21 @@
+1.npm create vite@latest apifetching -- --template feact
+2.cd apifetching
+3.code .
+4.
+
+
+
+
+
+8.create Components
+                 pages/
+                       1.LandingPage.jsx
+                       2.Products.jsx
+                       3.ViewProducts.jsx
+                       4.pnf.jsx
+                Components/
+                       1.Header.jsx
+                       2.Footer.jsx
+                       3.Card.jsx
+9.Implement Routing
+10.Designing
